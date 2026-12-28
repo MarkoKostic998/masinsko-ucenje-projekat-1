@@ -2,7 +2,7 @@
 
 **Predmet:** Mašinsko učenje
 **Tema:** Predviđanje vrste prevoza kojom stanovnici Hanoja obavljaju svakodnevna putovanja (klasifikacija u više klasa)
-**Ciljna promenljiva:** `vehic`
+**Ciljna promenljiva:** `vehic`, svedena na tri klase: `moto`, `car` i `other` (sve ostale vrste prevoza)
 **Skup podataka:** [Vehicle at Ha Noi](https://www.kaggle.com/datasets/thanhlamdev/vehicle-at-ha-noi) – anketa projekta UTM-Hanoi (Urban Transport Modelling for Sustainable Well-Being in Hanoi), ~25.600 ispitanika, 58 kolona. Licenca: Apache 2.0.
 
 ## Pokretanje
