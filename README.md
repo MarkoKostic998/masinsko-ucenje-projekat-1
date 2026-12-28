@@ -13,7 +13,7 @@
    pip install -r requirements.txt
    ```
 
-2. Podaci se preuzimaju automatski pri prvom pokretanju (paket `kagglehub`, javni skup, nalog nije potreban) i čuvaju u `data/`. Ručna alternativa: preuzeti arhivu sa Kaggle stranice i raspakovati `dataHN.csv` i `district_data.csv` u `data/`.
+2. Podaci su deo repozitorijuma (`data/`), pa nije potrebno posebno preuzimanje. Ako fajlovi nedostaju, notebook ih sam preuzima sa Kaggle-a (paket `kagglehub`, nalog nije potreban).
 
 3. Pokrenuti notebook od početka do kraja:
 
@@ -30,7 +30,7 @@
 | Putanja | Sadržaj |
 |---|---|
 | `projekat.ipynb` | ceo projekat: 8 zadataka, kod, tabele rezultata, diskusija |
-| `data/` | lokalni podaci (ne commit-uju se) |
+| `data/` | podaci sa Kaggle-a, neizmenjeni: `dataHN.csv` (anketa) i `district_data.csv` (okruzi, ne koristi se); autor objave *thanhlamdev*, licenca Apache 2.0 |
 | `requirements.txt` | potrebne biblioteke |
 
 ## Kontrolna lista za predaju
