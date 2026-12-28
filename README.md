@@ -1,4 +1,4 @@
-# Projekat I – Marko Kostić (1754)
+# Projekat I – Marko Kostić (1754), Dunja Trajkov (2348)
 
 **Predmet:** Mašinsko učenje
 **Tema:** Predviđanje vrste prevoza kojom stanovnici Hanoja obavljaju svakodnevna putovanja (klasifikacija u više klasa)
