@@ -32,16 +32,3 @@
 | `projekat.ipynb` | ceo projekat: 8 zadataka, kod, tabele rezultata, diskusija |
 | `data/` | podaci sa Kaggle-a, neizmenjeni: `dataHN.csv` (anketa) i `district_data.csv` (okruzi, ne koristi se); autor objave *thanhlamdev*, licenca Apache 2.0 |
 | `requirements.txt` | potrebne biblioteke |
-
-## Kontrolna lista za predaju
-
-- [ ] 1. Definisanje problema: izvor, jedan primer, ciljna promenljiva, atributi dostupni u trenutku predviđanja, provera kolona koje otkrivaju ishod
-- [ ] 2. Test skup izdvojen na početku, način podele obrazložen
-- [ ] 3. EDA na trening skupu; svaki postupak pripreme obrazložen nalazom; provera curenja podataka
-- [ ] 4. Glavna metrika obrazložena; baseline, ≥2 pojedinačna modela, boosting, stacking
-- [ ] 5. Iste validacione podele i metrika; rezultati pre/posle podešavanja; sve što uči iz podataka u `Pipeline`; stacking na out-of-fold predikcijama
-- [ ] 6. Redukcija dimenzionalnosti u `Pipeline`; sa i bez redukcije; broj atributa pre/posle; zaključak
-- [ ] 7. Dva modela izabrana pre test skupa; rezultat oba, razlika i 95% interval poverenja
-- [ ] 8. Interpretacija, matrica konfuzije, analiza grešaka, diskusija (praktični značaj, složenost, ograničenja)
-- [ ] Sve ćelije izvršene redom, izlazi sačuvani
-- [ ] Javni GitHub repozitorijum, link postavljen na forum predmeta
